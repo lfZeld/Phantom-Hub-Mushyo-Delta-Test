@@ -1,9 +1,9 @@
 {
   "version": "v315",
-  "commit": "e70387f433a0c731a1651031eb664f058db943bf",
+  "commit": "f066013a3c6aecd87e649ed589a7a20200d11d45",
   "changes": [
-    "Botão UPDATE fixado no rodapé, visível apenas quando houver uma versão mais nova.",
+    "Botão UPDATE destacado na GUI, visível apenas quando houver uma nova versão.",
     "Reload do hub sem sair do jogo, mantendo a política de Auto Save existente.",
-    "Notificação de atualização aponta para o botão do rodapé."
+    "Notificação informa que o botão UPDATE está na GUI."
   ]
 }
