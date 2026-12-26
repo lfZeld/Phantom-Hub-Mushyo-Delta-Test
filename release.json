@@ -1,6 +1,4 @@
 {
-  "version": "v311-delta-test",
-  "changes": [
-    "Isolated UI scope to reduce Luau local register usage."
-  ]
+  "version": "v311",
+  "changes": []
 }
