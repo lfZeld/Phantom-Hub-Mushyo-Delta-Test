@@ -1,9 +1,10 @@
 {
   "version": "v315",
-  "commit": "f066013a3c6aecd87e649ed589a7a20200d11d45",
+  "commit": "fd765394a9560315a5ed6327ccaf01113c440983",
   "changes": [
-    "Botão UPDATE destacado na GUI, visível apenas quando houver uma nova versão.",
+    "Botão UPDATE destacado na GUI com indicador NEW, visível apenas quando houver uma nova versão.",
     "Reload do hub sem sair do jogo, mantendo a política de Auto Save existente.",
-    "Notificação informa que o botão UPDATE está na GUI."
+    "Notificação indica o botão UPDATE na GUI.",
+    "Melhorias anteriores do Auto Grab, Adaptive Ping, Auto Rhythm e compatibilidade Delta mantidas."
   ]
 }
