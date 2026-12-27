@@ -1,10 +1,10 @@
 {
-  "version": "v326",
-  "commit": "dfd6804efcdbb0b09ccf9844278678178d7a1399",
+  "version": "v327",
+  "commit": "f2a5b6a9e57e73f16a55491fdb2821219d789aa4",
   "changes": [
-    "Auto Pincel: Auto-detect no ar mira diretamente abaixo do personagem, sem adiantar o ponto.",
-    "Deteccao de retorno das Backrooms, respawn e troca de personagem melhorada.",
-    "Limite de altura mantido para pisos e voo, sem bloquear saltos curtos.",
-    "Marcador acompanha o ponto embaixo do alvo; sem deslocamento lateral quando nao ha espaco."
+    "Auto Pincel: verificacao de piso continuo sob o jogador no Auto-detect.",
+    "Correcao de falsos bloqueios em juntas niveladas entre pecas do mapa.",
+    "Marcador atualizado durante o salto e diagnostico de bloqueios no console.",
+    "Modo manual e limites de alcance preservados."
   ]
 }
