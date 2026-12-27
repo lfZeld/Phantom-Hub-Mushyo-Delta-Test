@@ -1,10 +1,10 @@
 {
-  "version": "v327",
-  "commit": "f2a5b6a9e57e73f16a55491fdb2821219d789aa4",
+  "version": "v328",
+  "commit": "bc6d5a816419434b98292ece3ed227aaad56fc26",
   "changes": [
-    "Auto Pincel: verificacao de piso continuo sob o jogador no Auto-detect.",
-    "Correcao de falsos bloqueios em juntas niveladas entre pecas do mapa.",
-    "Marcador atualizado durante o salto e diagnostico de bloqueios no console.",
-    "Modo manual e limites de alcance preservados."
+    "Auto Pincel: salto parado continua mirando embaixo; salto em movimento calcula a aterrissagem pela velocidade e gravidade.",
+    "Previsao de pouso revalidada antes da colocacao, sem distancia minima forcada.",
+    "Respeita piso continuo, alcance, altura e obstaculos no caminho.",
+    "Modo manual, detecao de retorno das Backrooms e respawn preservados."
   ]
 }
