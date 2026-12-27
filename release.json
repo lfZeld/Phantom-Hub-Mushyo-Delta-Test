@@ -1,10 +1,10 @@
 {
-  "version": "v330",
-  "commit": "7c9cbfb9a2b04b936f4587782356f98270859393",
+  "version": "v331",
+  "commit": "d9867008fb4c381431ab717248bd44137bf0275d",
   "changes": [
-    "Auto Pincel: confirmacao da direcao real de caminhada antes de pintar.",
-    "Passos curtos e paradas cancelam a previsao; mudancas bruscas reiniciam a deteccao.",
-    "Revalidacao do alinhamento no instante da colocacao, sem ponto antigo atras ou de lado.",
-    "Previsao de saltos, retorno do portal e modo manual preservados."
+    "Auto Pincel: prediction de caminhada baseado na velocidade real, limitado a 4-8 studs.",
+    "Validacao de obstaculos no caminho; sem desvio lateral automatico quando nao ha piso valido.",
+    "Recusas do servidor nao aumentam a distancia de previsao; intervalo conservador entre tentativas no Auto-detect.",
+    "Prediction de salto, retorno do portal e modo manual preservados."
   ]
 }
