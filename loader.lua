@@ -4,7 +4,7 @@ local HttpService = game:GetService("HttpService")
 local repo = "lfZeld/Phantom-Hub-Mushyo-Delta-Test"
 local raw = "https://raw.githubusercontent.com/" .. repo .. "/"
 local file = "/Mushyo%20-%20Phantom%20Hub"
-local fallback = "fe5500ed375a7a970d6baa4d0c795bb59c8ebe4e"
+local fallback = "1ac7902d0bb7d262158847b5f7758cc43382f2ac"
 
 local function nonce()
     return HttpService:GenerateGUID(false)
