@@ -1,10 +1,8 @@
 {
-  "version": "v331",
-  "commit": "d9867008fb4c381431ab717248bd44137bf0275d",
+  "version": "v346",
+  "commit": "fe4929d4fc374d831af7ebc1af1b3e856a8f02bf",
   "changes": [
-    "Auto Pincel: prediction de caminhada baseado na velocidade real, limitado a 4-8 studs.",
-    "Validacao de obstaculos no caminho; sem desvio lateral automatico quando nao ha piso valido.",
-    "Recusas do servidor nao aumentam a distancia de previsao; intervalo conservador entre tentativas no Auto-detect.",
-    "Prediction de salto, retorno do portal e modo manual preservados."
+    "Auto Pincel: previsão mais rápida e responsiva, iniciando em 6,5 studs.",
+    "Phantom Tag removida da edição Delta, incluindo o compartilhamento de presença."
   ]
 }
