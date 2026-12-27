@@ -1,9 +1,8 @@
 {
-  "version": "v321",
-  "commit": "1ac7902d0bb7d262158847b5f7758cc43382f2ac",
+  "version": "v322",
+  "commit": "ab76f3ea645b5f91ec9f67e515ec1f0803b5f898",
   "changes": [
-    "Seta do seletor de CFG alinhada ao extremo direito.",
-    "Lista de CFGs com altura automática conforme a quantidade de arquivos, sem espaço vazio excedente.",
-    "Comportamento de seleção e Load preservado."
+    "Corrigido texto duplicado no seletor de CFG: apenas um rótulo exibe o nome selecionado.",
+    "Seta alinhada, lista de altura automática e carregamento pelo botão Load preservados."
   ]
 }
