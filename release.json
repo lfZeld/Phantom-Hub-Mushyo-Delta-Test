@@ -1,8 +1,9 @@
 {
-  "version": "v322",
-  "commit": "ab76f3ea645b5f91ec9f67e515ec1f0803b5f898",
+  "version": "v323",
+  "commit": "6e699e2fed8b2a7b6cf1799a42ce7082b2ea3cce",
   "changes": [
-    "Corrigido texto duplicado no seletor de CFG: apenas um rótulo exibe o nome selecionado.",
-    "Seta alinhada, lista de altura automática e carregamento pelo botão Load preservados."
+    "Verificação de atualização com rotas alternativas do GitHub em caso de cache ou falha.",
+    "Consulta ao abrir o menu ou Logs Update e verificação periódica a cada 25 segundos.",
+    "Botão UPDATE e notificação somente quando existir uma versão superior à instalada."
   ]
 }
