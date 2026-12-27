@@ -1,10 +1,10 @@
 {
-  "version": "v319",
-  "commit": "7b8c5993c1653f1ffffb2d073f5a1fbcab63fab6",
+  "version": "v320",
+  "commit": "fe5500ed375a7a970d6baa4d0c795bb59c8ebe4e",
   "changes": [
-    "Proporções compactas e tipografia consistente nas abas, com switches padronizados.",
-    "Ícones de teclado, monitor, pasta e código desenhados na interface, sem caracteres incompatíveis.",
-    "Correção da tecla de atalho visível e botões de configuração padronizados.",
-    "Menu lateral ajustado e prioridade visual das notificações no lado esquerdo corrigida."
+    "Seletor expansível de CFGs salvas no cartão Configuração, com lista recolhível.",
+    "Selecionar CFG não aplica nem grava alterações: Load passa a carregar explicitamente.",
+    "CFG selecionada e CFG ativa separadas para preservar o destino do Auto Save.",
+    "Create usa o campo de nome; Load, Save, Delete e Set Auto Load usam a CFG selecionada."
   ]
 }
