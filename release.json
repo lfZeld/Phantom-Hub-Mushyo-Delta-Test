@@ -1,10 +1,10 @@
 {
-  "version": "v317",
-  "commit": "8c90c90b074b784ee76b5c5bb40d4c420b5586ff",
+  "version": "v318",
+  "commit": "e33c4dbbdd117bb2a2c625866ac51a39ecddaa82",
   "changes": [
-    "Interface renovada com navegação lateral compacta e cartão do jogo atual.",
-    "Configurações em cartões recolhíveis, organizados em duas colunas no PC e uma no mobile.",
-    "Admin Detection e Phantom Tag reunidos na aba Esp admin + Tag Phantom.",
-    "Controles das demais abas agrupados visualmente e ajuste de largura e altura do menu."
+    "Correção da sobreposição que ocultava textos e switches das abas.",
+    "Configurações redesenhadas com cartões compactos, sliders de largura, altura e escala.",
+    "Navegação lateral e tema escuro sólido com destaque roxo na aba ativa.",
+    "Fundo personalizado disponível mediante aplicação manual, sem ocultar o novo visual na inicialização."
   ]
 }
