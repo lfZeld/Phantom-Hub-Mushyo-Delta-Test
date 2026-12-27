@@ -1,10 +1,10 @@
 {
-  "version": "v325",
-  "commit": "ec25fa3954ca93991cdcea57ff131fa9e67218cd",
+  "version": "v326",
+  "commit": "dfd6804efcdbb0b09ccf9844278678178d7a1399",
   "changes": [
-    "Auto Pincel: distancias do Auto-detect limitadas e sem acumulo de tentativas.",
-    "Busca de locais validos restringida a frente do alvo, com pequenos ajustes laterais.",
-    "Altura configurada respeitada em qualquer tipo de movimento; validacao antes de aplicar.",
-    "Correcao de cache de alvo e previsao apos mudancas de direcao."
+    "Auto Pincel: Auto-detect no ar mira diretamente abaixo do personagem, sem adiantar o ponto.",
+    "Deteccao de retorno das Backrooms, respawn e troca de personagem melhorada.",
+    "Limite de altura mantido para pisos e voo, sem bloquear saltos curtos.",
+    "Marcador acompanha o ponto embaixo do alvo; sem deslocamento lateral quando nao ha espaco."
   ]
 }
