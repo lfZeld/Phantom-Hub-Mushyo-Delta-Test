@@ -1,8 +1,10 @@
 {
-  "version": "v316",
-  "commit": "fe85090482672b4b7738fcc6fc41f1250b5aeed1",
+  "version": "v317",
+  "commit": "8c90c90b074b784ee76b5c5bb40d4c420b5586ff",
   "changes": [
-    "Notificação de nova atualização no lado esquerdo da tela.",
-    "Botão UPDATE com NEW e reload do hub preservados."
+    "Interface renovada com navegação lateral compacta e cartão do jogo atual.",
+    "Configurações em cartões recolhíveis, organizados em duas colunas no PC e uma no mobile.",
+    "Admin Detection e Phantom Tag reunidos na aba Esp admin + Tag Phantom.",
+    "Controles das demais abas agrupados visualmente e ajuste de largura e altura do menu."
   ]
 }
