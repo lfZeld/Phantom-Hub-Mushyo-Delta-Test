@@ -1,10 +1,9 @@
 {
-  "version": "v320",
-  "commit": "fe5500ed375a7a970d6baa4d0c795bb59c8ebe4e",
+  "version": "v321",
+  "commit": "1ac7902d0bb7d262158847b5f7758cc43382f2ac",
   "changes": [
-    "Seletor expansível de CFGs salvas no cartão Configuração, com lista recolhível.",
-    "Selecionar CFG não aplica nem grava alterações: Load passa a carregar explicitamente.",
-    "CFG selecionada e CFG ativa separadas para preservar o destino do Auto Save.",
-    "Create usa o campo de nome; Load, Save, Delete e Set Auto Load usam a CFG selecionada."
+    "Seta do seletor de CFG alinhada ao extremo direito.",
+    "Lista de CFGs com altura automática conforme a quantidade de arquivos, sem espaço vazio excedente.",
+    "Comportamento de seleção e Load preservado."
   ]
 }
