@@ -1,8 +1,11 @@
 {
-  "version": "v346",
-  "commit": "fe4929d4fc374d831af7ebc1af1b3e856a8f02bf",
+  "version": "v354",
+  "commit": "82e39af4e5ef4f29d93f7b39a75465479e8dae41",
   "changes": [
-    "Auto Pincel: previsão mais rápida e responsiva, iniciando em 6,5 studs.",
-    "Phantom Tag removida da edição Delta, incluindo o compartilhamento de presença."
+    "Auto Pincel: previsão mais responsiva durante a caminhada e os saltos, com círculo mais suave.",
+    "Auto Pincel: melhor detecção no retorno pelo portal e leitura mais precisa do piso.",
+    "Configurações: Set Auto Load abaixo do Auto Save.",
+    "Sistema de Update: verificação de novas atualizações mais rápida.",
+    "Phantom Tag permanece removida da edição Delta."
   ]
 }
