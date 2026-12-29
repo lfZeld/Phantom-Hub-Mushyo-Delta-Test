@@ -1,10 +1,9 @@
 {
-  "version": "v372",
-  "commit": "ff4fd601426c45c68d6ee5e5e6ebee22a7c1d8b9",
+  "version": "v373",
+  "commit": "53bf640a2cd952263b155c0102199cc562ba815b",
   "changes": [
-    "Auto Pincel: melhorias no prediction, seleção de alvo e controles de velocidade e limite.",
-    "Auto Pincel: ajustes no visual do alcance e na detecção de saltos e portais.",
-    "Tela de boas-vindas: alinhamento corrigido ao abrir e reabrir.",
+    "Auto Pincel: perfis experimentais de velocidade e salto para as três molas.",
+    "Caminhada normal continua respeitando os sliders de Auto Predict.",
     "Phantom Tag permanece removida da edição Delta."
   ]
 }
