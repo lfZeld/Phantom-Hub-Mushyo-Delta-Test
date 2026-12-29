@@ -1,9 +1,8 @@
 {
-  "version": "v373",
-  "commit": "53bf640a2cd952263b155c0102199cc562ba815b",
+  "version": "v374",
+  "commit": "cb2a56b6c3e0d7e9b7cd18cb4fe76b1da5efc1e6",
   "changes": [
-    "Auto Pincel: perfis experimentais de velocidade e salto para as três molas.",
-    "Caminhada normal continua respeitando os sliders de Auto Predict.",
+    "Configurações: Auto Save dos sliders e Target Bind do Auto Pincel corrigido.",
     "Phantom Tag permanece removida da edição Delta."
   ]
 }
