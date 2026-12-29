@@ -1,11 +1,10 @@
 {
-  "version": "v354",
-  "commit": "82e39af4e5ef4f29d93f7b39a75465479e8dae41",
+  "version": "v372",
+  "commit": "ff4fd601426c45c68d6ee5e5e6ebee22a7c1d8b9",
   "changes": [
-    "Auto Pincel: previsão mais responsiva durante a caminhada e os saltos, com círculo mais suave.",
-    "Auto Pincel: melhor detecção no retorno pelo portal e leitura mais precisa do piso.",
-    "Configurações: Set Auto Load abaixo do Auto Save.",
-    "Sistema de Update: verificação de novas atualizações mais rápida.",
+    "Auto Pincel: melhorias no prediction, seleção de alvo e controles de velocidade e limite.",
+    "Auto Pincel: ajustes no visual do alcance e na detecção de saltos e portais.",
+    "Tela de boas-vindas: alinhamento corrigido ao abrir e reabrir.",
     "Phantom Tag permanece removida da edição Delta."
   ]
 }
